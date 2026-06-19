@@ -1,0 +1,83 @@
+<!-- Name: Prithvi Raj Tomar | Roll No: 2502901520291 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InternConnect - Internship Application Form</title>
+  <link rel="stylesheet" href="css files/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>InternConnect</h1>
+    <p>Apply for Summer Internship 2026</p>
+  </header>
+
+  <main>
+    <form>
+
+      <fieldset>
+        <h2>Personal Information</h2>
+
+        <label for="name">Full Name *</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required><br><br>
+
+        <label for="email">Email Address *</label><br>
+        <input type="email" id="email" name="email" placeholder="yourname@example.com" required><br><br>
+
+        <label for="phone">Mobile Number (10 digits) *</label><br>
+        <input type="tel" id="phone" name="phone" placeholder="9876543210" required><br><br>
+
+        <label for="dob">Date of Birth</label><br>
+        <input type="date" id="dob" name="dob"><br><br>
+
+        <label for="college">College / University</label><br>
+        <input type="text" id="college" name="college" list="college-list" placeholder="Start typing your college name">
+        <datalist id="college-list">
+          <option value="ABESIT, Ghaziabad">
+          <option value="IIT Delhi">
+          <option value="IIIT Delhi">
+          <option value="NIT">
+          <option value="AKTU">
+          <option value="Amity University">
+        </datalist><br><br>
+
+      </fieldset>
+
+      <fieldset>
+        <h2>Internship Preferences</h2>
+
+        <label>Preferred Role *</label><br>
+        <input type="radio" id="role-fe" name="role" value="frontend" required>
+        <label for="role-fe">Frontend Developer</label><br>
+        <input type="radio" id="role-be" name="role" value="backend">
+        <label for="role-be">Backend Developer</label><br>
+        <input type="radio" id="role-ml" name="role" value="ml">
+        <label for="role-ml">Machine Learning</label><br>
+        <input type="radio" id="role-ds" name="role" value="data">
+        <label for="role-ds">Web Developer</label><br><br>
+
+        <label for="duration">Internship Duration (weeks): <span id="duration-value">4</span></label><br>
+        <input type="range" id="duration" name="duration" min="4" max="24"><br><br>
+
+        <label for="start-date">Preferred Start Date</label><br>
+        <input type="date" id="start-date" name="start-date"><br><br>
+
+        <label for="message">Cover Letter / Message</label><br>
+        <textarea id="message" name="message" rows="5" cols="50"
+          placeholder="Write briefly about yourself, your skills, and why you want this internship..."></textarea><br><br>
+
+        <button type="submit">Submit Application</button>
+
+      </fieldset>
+
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 InternConnect. All applications are reviewed within 3 business days.</p>
+  </footer>
+
+</body>
+</html>
